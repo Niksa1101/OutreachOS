@@ -13,3 +13,4 @@ headless render engine with no UI at all.
 | `hooks/`      | Module-specific React hooks                                       |
 | `api/`        | TanStack Query hooks over the generated client in `core/api`      |
 | `state/`      | Zustand stores for ephemeral editor interaction state only        |
+| `lib/`        | Plain TypeScript helpers: overlay geometry, trim, validation      |

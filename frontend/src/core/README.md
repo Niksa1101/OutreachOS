@@ -10,6 +10,7 @@ modules need the same behaviour, it moves here rather than being imported across
 | Directory   | Owns                                                                                                             |
 | ----------- | ---------------------------------------------------------------------------------------------------------------- |
 | `api/`      | Typed fetch wrapper, auth token custody, generated OpenAPI types                                                 |
+| `boot/`     | Everything that has to work before there is a backend                                                            |
 | `media/`    | ADR-0012 local-media transport — path-to-URL, shared by every screen that shows the user's own video/image files |
 | `sse/`      | The single SSE connection and its event dispatch into TanStack Query                                             |
 | `ui/`       | Custom components, composed from shadcn primitives, styled only via tokens                                       |

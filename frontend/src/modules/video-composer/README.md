@@ -3,8 +3,8 @@
 Generates personalized outreach videos in batches by overlaying one reusable
 talking-head video onto many website screen recordings.
 
-Empty until P2 — P0 builds only the shell that will host it, and P1 is a headless
-render engine with no UI at all.
+The UI arrived in P2: P0 built only the shell that hosts it, and P1 was a
+headless render engine with no UI at all.
 
 | Directory     | Owns                                                              |
 | ------------- | ----------------------------------------------------------------- |

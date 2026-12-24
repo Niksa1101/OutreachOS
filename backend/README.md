@@ -14,9 +14,10 @@ src/outreachos_backend/
   modules/
     video_composer/     router, service, models, schemas
   rendering/
-    ffmpeg.py           binary resolution + process wrapper
+    binaries.py         FFmpeg binary resolution
+    process.py          FFmpeg subprocess wrapper
     probe.py            FFprobe
-    overlay_builder.py  Pillow asset generation
+    overlay_assets.py   Pillow asset generation
     steps/              composite step objects
     pipeline.py         filtergraph assembly
     queue/              worker pool, job state machine

@@ -88,7 +88,7 @@ fails if any of them drift.
 
 ```
 frontend/     React 19 + TypeScript + Vite       core/ and modules/, isolation enforced by ESLint
-src-tauri/    Tauri 2 shell (checkpoint 2)       thin: window, sidecar lifecycle, native dialogs
+src-tauri/    Tauri 2 shell                      thin: window, sidecar lifecycle, native dialogs
 backend/      FastAPI sidecar                    all domain logic lives here
 vendor/       Pinned FFmpeg binaries             gitignored, fetched by script
 scripts/      Repo tooling

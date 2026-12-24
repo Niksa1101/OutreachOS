@@ -64,14 +64,16 @@ uv sync --directory backend
 
 ## Commands
 
-| Command             | Does                                                 |
-| ------------------- | ---------------------------------------------------- |
-| `pnpm lint`         | ESLint + Ruff                                        |
-| `pnpm typecheck`    | `tsc --noEmit` + mypy strict                         |
-| `pnpm test`         | Vitest + pytest                                      |
-| `pnpm build`        | Typecheck and build the frontend                     |
-| `pnpm format`       | Prettier (TS/JS/MD) + Ruff format (Python)           |
-| `pnpm sync-version` | Propagate the root `package.json` version everywhere |
+| Command              | Does                                                 |
+| -------------------- | ---------------------------------------------------- |
+| `pnpm lint`          | ESLint + Ruff                                        |
+| `pnpm typecheck`     | `tsc --noEmit` + mypy strict                         |
+| `pnpm test`          | Vitest + pytest                                      |
+| `pnpm build`         | Typecheck and build the frontend                     |
+| `pnpm format`        | Prettier (TS/JS/MD) + Ruff format (Python)           |
+| `pnpm sync-version`  | Propagate the root `package.json` version everywhere |
+| `pnpm dev:backend`   | Run the backend alone, without Tauri                 |
+| `pnpm gen-api-types` | Regenerate frontend API types from the backend       |
 
 Each of these has `:js` and `:py` variants for running one side alone.
 

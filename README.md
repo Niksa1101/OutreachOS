@@ -66,6 +66,7 @@ uv sync --directory backend
 
 | Command              | Does                                                 |
 | -------------------- | ---------------------------------------------------- |
+| `pnpm dev`           | Run the desktop app (Tauri dev mode)                 |
 | `pnpm lint`          | ESLint + Ruff                                        |
 | `pnpm typecheck`     | `tsc --noEmit` + mypy strict                         |
 | `pnpm test`          | Vitest + pytest                                      |

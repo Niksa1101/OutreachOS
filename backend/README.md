@@ -10,6 +10,8 @@ no outbound network calls of any kind.
 
 ```
 src/outreachos_backend/
+  __main__.py           sidecar process entry point
+  main.py               ASGI app imported by the OpenAPI schema dump
   core/                 config, db session, event bus, workspace paths, logging
   modules/
     video_composer/     router, service, models, schemas

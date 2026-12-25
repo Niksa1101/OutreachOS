@@ -95,6 +95,7 @@ backend/      FastAPI sidecar                    all domain logic lives here
 vendor/       Pinned FFmpeg binaries             gitignored, fetched by script
 scripts/      Repo tooling
 docs/         Decision records and verification checklist
+Tickets/      Implementation tickets, one file per slice
 ```
 
 Rust is deliberately thin — a shell, not a third business-logic layer. The

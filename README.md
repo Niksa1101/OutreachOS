@@ -75,7 +75,8 @@ uv sync --directory backend
 | `pnpm dev:backend`   | Run the backend alone, without Tauri                 |
 | `pnpm gen-api-types` | Regenerate frontend API types from the backend       |
 
-Each of these has `:js` and `:py` variants for running one side alone.
+`lint`, `typecheck` and `test` also have `:js` and `:py` variants for running one
+side alone.
 
 The root `package.json` **version is authoritative**. `pnpm version minor` bumps
 and tags in one command; `tauri.conf.json` reads it natively; `sync-version`

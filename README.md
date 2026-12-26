@@ -77,7 +77,8 @@ uv sync --directory backend
 | `pnpm gen-api-types` | Regenerate frontend API types from the backend       |
 
 `lint`, `typecheck` and `test` also have `:js` and `:py` variants for running one
-side alone.
+side alone. `sync-version:check` and `gen-api-types:check` report drift without
+changing the repo, and `format:check` runs the Prettier check only.
 
 The root `package.json` **version is authoritative**. `pnpm version minor` bumps
 and tags in one command; `tauri.conf.json` reads it natively; `sync-version`
